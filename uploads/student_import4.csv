@@ -1,0 +1,6 @@
+sname,mname,lname,birthday,age,place_birth,sex,class_id,section_id,parent_id,roll,email,phone,password,session
+lumala,Michael,Doe,5/12/2008,17,Kampala,Male,3,1,4,101,john.doe@example.com,701234567,12345,2025
+nankinga,Mary,Smith,3/20/2009,16,Entebbe,Female,3,1,5,102,jane.smith@example.com,707654321,abcde,2025
+kimera,,Okello,11/2/2007,18,Jinja,Male,3,1,5,103,peter.okello@example.com,709876543,pass123,2025
+nalumu,Ann,Nakato,1/15/2010,15,Mbarara,Female,3,1,6,104,sarah.nakato@example.com,705555555,securepwd,2025
+nalweyiso,mellisa,unia,1/16/2010,15,Mbarara,Female,3,1,4,104,sarah.nakato@example.com,705555555,securepwd,2025
